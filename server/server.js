@@ -27,7 +27,7 @@ app.use(cors({
 }));
 
 // API Endpoints
-app.use('/api/status', (req, res) => res.send("API Working Now!"));
+app.use('/api/status', (req, res) => res.send("API Working!"));
 app.use('/api/auth', authRouter);
 app.use('/api/user', userRouter);
 app.use('/api/product', productRouter);
